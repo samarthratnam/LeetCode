@@ -11,18 +11,9 @@ public:
                char top = p.top();
                 p.pop();
 
-                if(s[i] == ')' && top != '(') {
+                if((s[i] == ')' && top != '(') || (s[i] == '}' && top != '{') || (s[i] == ']' && top != '[')) {
                     return false;
                 }
-
-                if(s[i] == ']' && top != '[') {
-                    return false;
-                }
-
-                if(s[i] == '}' && top != '{') {
-                    return false;
-                }
-
             }         
         }
         return p.empty();
