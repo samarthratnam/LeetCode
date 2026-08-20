@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/samarthratnam/LeetCode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/samarthratnam/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/samarthratnam/LeetCode/tree/master/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/samarthratnam/LeetCode/tree/master/0037-sudoku-solver) |
 | [0053-maximum-subarray](https://github.com/samarthratnam/LeetCode/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/samarthratnam/LeetCode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/samarthratnam/LeetCode/tree/master/0268-missing-number) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/samarthratnam/LeetCode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/samarthratnam/LeetCode/tree/master/0013-roman-to-integer) |
+| [0037-sudoku-solver](https://github.com/samarthratnam/LeetCode/tree/master/0037-sudoku-solver) |
 | [0268-missing-number](https://github.com/samarthratnam/LeetCode/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/samarthratnam/LeetCode/tree/master/0496-next-greater-element-i) |
 ## Two Pointers
@@ -125,4 +127,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/samarthratnam/LeetCode/tree/master/0155-min-stack) |
+## Backtracking
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/samarthratnam/LeetCode/tree/master/0037-sudoku-solver) |
+## Matrix
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/samarthratnam/LeetCode/tree/master/0037-sudoku-solver) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/samarthratnam/LeetCode/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/samarthratnam/LeetCode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
