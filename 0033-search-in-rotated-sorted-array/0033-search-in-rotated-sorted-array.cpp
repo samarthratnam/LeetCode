@@ -1,8 +1,8 @@
 class Solution {
 public:
     int search(vector<int>& nums, int target) {
-        int st = 0;
         int n = nums.size();
+        int st = 0;
         int end = n - 1;
 
         while(st <= end){
